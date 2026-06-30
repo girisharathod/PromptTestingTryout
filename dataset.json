@@ -1,0 +1,17 @@
+[
+  {
+    "task": "Extract all AWS S3 bucket names from CloudFormation template resource names using a pattern that matches 'AWS::S3::Bucket' resource types",
+    "format": "regex",
+    "solution_criteria": "Regex should correctly identify and capture S3 bucket resource identifiers in CloudFormation YAML/JSON, handling various naming conventions and whitespace patterns"
+  },
+  {
+    "task": "Parse an AWS IAM policy JSON document and extract all actions (Action field values) that contain wildcard permissions",
+    "format": "python",
+    "solution_criteria": "Function should return a list of all IAM actions containing wildcards, handle both single action strings and action arrays, and correctly identify patterns like 's3:*' or '*'"
+  },
+  {
+    "task": "Generate a valid AWS Lambda environment variables JSON configuration object with common security and logging settings (DEBUG mode, LOG_LEVEL, ENVIRONMENT, REGION)",
+    "format": "json",
+    "solution_criteria": "JSON should be a properly formatted key-value object compatible with AWS Lambda env vars, contain all specified settings with reasonable default values, and be valid JSON syntax"
+  }
+]
